@@ -28,7 +28,6 @@
 |Function|URL|
 |--------|---|
 |[기관 상세정보](storedetail)|/{storename}/information|
-
 <br>
 
 ### 리뷰작성화면
