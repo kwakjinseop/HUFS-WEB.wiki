@@ -9,8 +9,8 @@
 
 |Function|URL|
 |--------|-------|
-|[구글 로그인]|/users/login/google|
-|[페이스북 로그인]|/users/login/facebook|
+|[구글 로그인](googlelogin)|/users/login/google|
+|[페이스북 로그인](facebooklogin)|/users/login/facebook|
 |[로그아웃](logout)|/users/logout|
 <br>
 
@@ -18,8 +18,8 @@
 
 |Function|URL|
 |--------|----|
-|[지도 메인화면]|/map|
-|[검색화면]|/map/search/{keyword}|
+|[지도 메인화면](mapview)|/map|
+|[검색화면](mapsearch)|/map/search/{keyword}|
 <br>
 
 
@@ -27,7 +27,7 @@
 
 |Function|URL|
 |--------|---|
-|[기관 상세정보 ]|/{storename}/information|
+|[기관 상세정보](storedetail)|/{storename}/information|
 
 <br>
 
@@ -35,4 +35,4 @@
 
 |Function|URL|
 |--------|---|
-|[리뷰작성창]|/{storename}/review|
+|[리뷰작성창](writereview)|/{storename}/review|
