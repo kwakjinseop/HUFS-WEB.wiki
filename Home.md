@@ -12,7 +12,7 @@
 |[구글 로그인](googlelogin)|/users/login/google|
 |[페이스북 로그인](facebooklogin)|/users/login/facebook|
 |[로그인](login)|/users/login/membership|
-|[회원가입](join membership)|/users/login/joinmembership|
+|[회원가입](joinmembership)|/users/login/joinmembership|
 |[로그아웃](logout)|/users/logout|
 <br>
 
